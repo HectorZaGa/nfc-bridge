@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="Descarga directa de las últimas versiones de NFC Bridge Sync, Tools, Driver para Windows y NFC Bridge Lite / Tools para Android.">
+  <title>NFC Bridge — Descargas oficiales</title>
+  <link rel="icon" type="image/png" href="assets/icons/nfc-mark.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden" data-i18n="skip_to_content">Saltar al contenido principal</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#main-content">
+        <img src="assets/icons/nfc-mark.png" alt="" width="28" height="28" decoding="async">
+        <span class="brand-text">NFC Bridge</span>
+      </a>
+
+      <nav aria-label="Navegación principal" data-i18n-aria="nav_primary_aria">
+        <ul class="nav-links">
+          <li><a href="#windows" data-i18n="nav_windows">Windows</a></li>
+          <li><a href="#android" data-i18n="nav_android">Android</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" id="prerelease-toggle" class="chip-btn" aria-pressed="false" data-i18n="toggle_prerelease">
+          Incluir pre-releases
+        </button>
+        <button type="button" id="lang-toggle" class="chip-btn" aria-label="Switch language to English">
+          EN
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1 id="main-content" tabindex="-1" data-i18n="hero_title">Descarga directa de NFC Bridge</h1>
+      <p class="hero-lead" data-i18n="hero_subtitle">
+        Usa tu smartphone como lector NFC para tu PC mediante USB, Wi-Fi, Bluetooth o Relay. Siempre enlazado directamente a la última release publicada en GitHub.
+      </p>
+
+      <div class="hero-bar">
+        <div id="platform-detect" class="detect-pill">
+          <span class="dot" aria-hidden="true"></span>
+          <span id="platform-detect-text" data-i18n="detect_loading">Detectando tu sistema...</span>
+        </div>
+        <div class="hero-actions">
+          <a id="hero-primary-btn" class="btn btn-primary" href="#windows" data-i18n="hero_cta_loading">
+            Consultando releases...
+          </a>
+          <button type="button" id="refresh-releases-btn" class="btn btn-secondary" data-i18n="btn_refresh">
+            Actualizar lista
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="product-section" aria-labelledby="heading-windows">
+      <div class="section-head">
+        <h2 id="heading-windows" data-i18n="section_windows_title">Windows Desktop y Driver</h2>
+        <p data-i18n="section_windows_desc">
+          El cliente de escritorio requiere NFC Bridge Driver instalado en Windows para exponer el lector PC/SC virtual.
+        </p>
+      </div>
+
+      <div class="card-grid card-grid--windows" id="windows">
+        <article class="card" data-product="sync">
+          <header class="card-header">
+            <img src="assets/icons/sync.png" alt="" width="48" height="48" decoding="async">
+            <div class="card-title-group">
+              <h3>NFC Bridge Sync</h3>
+              <p class="badge-row">
+                <span class="version-badge" data-role="version">...</span>
+                <span class="meta-text" data-role="meta"></span>
+              </p>
+            </div>
+          </header>
+          <p class="card-desc" data-i18n="desc_sync">
+            Cliente principal para bandeja del sistema en Windows. Gestiona perfiles, códigos QR y conexiones USB, TCP, Bluetooth, Wi-Fi Direct o Relay.
+          </p>
+          <div class="variant-field">
+            <label for="select-sync" data-i18n="label_variant">Archivo / arquitectura</label>
+            <select id="select-sync" data-role="variant-select" disabled>
+              <option value="" data-i18n="option_loading">Consultando GitHub...</option>
+            </select>
+          </div>
+          <footer class="card-footer">
+            <a class="btn btn-primary" data-role="download-btn" href="https://github.com/HectorZaGa/nfc-bridge-windows/releases" rel="noopener">
+              <span data-i18n="btn_download">Descargar</span>
+              <span class="visually-hidden"> NFC Bridge Sync</span>
+            </a>
+            <button type="button" class="btn btn-ghost" data-role="details-btn" disabled>
+              <span data-i18n="btn_files">Archivos y SHA-256</span>
+              <span class="visually-hidden"> de NFC Bridge Sync</span>
+            </button>
+          </footer>
+        </article>
+
+        <article class="card card--tools" data-product="tools">
+          <header class="card-header">
+            <img src="assets/icons/tools.png" alt="" width="48" height="48" decoding="async">
+            <div class="card-title-group">
+              <h3>NFC Bridge Tools</h3>
+              <p class="badge-row">
+                <span class="version-badge" data-role="version">...</span>
+                <span class="meta-text" data-role="meta"></span>
+              </p>
+            </div>
+          </header>
+          <p class="card-desc" data-i18n="desc_tools">
+            Edición Tools para Windows con identidad dedicada para diagnóstico y utilidades avanzadas de tarjetas NFC junto al puente PC/SC.
+          </p>
+          <div class="variant-field">
+            <label for="select-tools" data-i18n="label_variant">Archivo / arquitectura</label>
+            <select id="select-tools" data-role="variant-select" disabled>
+              <option value="" data-i18n="option_loading">Consultando GitHub...</option>
+            </select>
+          </div>
+          <footer class="card-footer">
+            <a class="btn btn-primary" data-role="download-btn" href="https://github.com/HectorZaGa/nfc-bridge-windows/releases" rel="noopener">
+              <span data-i18n="btn_download">Descargar</span>
+              <span class="visually-hidden"> NFC Bridge Tools</span>
+            </a>
+            <button type="button" class="btn btn-ghost" data-role="details-btn" disabled>
+              <span data-i18n="btn_files">Archivos y SHA-256</span>
+              <span class="visually-hidden"> de NFC Bridge Tools</span>
+            </button>
+          </footer>
+        </article>
+
+        <article class="card" data-product="driver">
+          <header class="card-header">
+            <img src="assets/icons/driver.png" alt="" width="48" height="48" decoding="async">
+            <div class="card-title-group">
+              <h3>NFC Bridge Driver</h3>
+              <p class="badge-row">
+                <span class="version-badge" data-role="version">...</span>
+                <span class="meta-text" data-role="meta"></span>
+              </p>
+            </div>
+          </header>
+          <p class="card-desc" data-i18n="desc_driver">
+            Servicio de transporte y emulación PC/SC obligatorio en Windows. También se puede instalar o actualizar automáticamente desde Sync o Tools.
+          </p>
+          <div class="variant-field">
+            <label for="select-driver" data-i18n="label_variant">Archivo / arquitectura</label>
+            <select id="select-driver" data-role="variant-select" disabled>
+              <option value="" data-i18n="option_loading">Consultando GitHub...</option>
+            </select>
+          </div>
+          <footer class="card-footer">
+            <a class="btn btn-primary" data-role="download-btn" href="https://github.com/HectorZaGa/nfc-bridge-driver/releases" rel="noopener">
+              <span data-i18n="btn_download">Descargar</span>
+              <span class="visually-hidden"> NFC Bridge Driver</span>
+            </a>
+            <button type="button" class="btn btn-ghost" data-role="details-btn" disabled>
+              <span data-i18n="btn_files">Archivos y SHA-256</span>
+              <span class="visually-hidden"> de NFC Bridge Driver</span>
+            </button>
+          </footer>
+        </article>
+      </div>
+    </section>
+
+    <section class="product-section" aria-labelledby="heading-android">
+      <div class="section-head">
+        <h2 id="heading-android" data-i18n="section_android_title">Android (APK)</h2>
+        <p data-i18n="section_android_desc">
+          Elige la edición ligera solo puente o la edición Tools con utilidades NFC integradas en el teléfono.
+        </p>
+      </div>
+
+      <div class="card-grid card-grid--android" id="android">
+        <article class="card" data-product="android-lite">
+          <header class="card-header">
+            <img src="assets/icons/android-lite.svg" alt="" width="48" height="48" decoding="async">
+            <div class="card-title-group">
+              <h3>NFC Bridge Lite</h3>
+              <p class="badge-row">
+                <span class="version-badge" data-role="version">...</span>
+                <span class="meta-text" data-role="meta"></span>
+              </p>
+            </div>
+          </header>
+          <p class="card-desc" data-i18n="desc_android_lite">
+            Aplicación Android minimalista enfocada en compartir el chip NFC del móvil con Windows a través de USB, red local, Bluetooth o Relay.
+          </p>
+          <div class="variant-field">
+            <label for="select-android-lite" data-i18n="label_apk_variant">Variante APK</label>
+            <select id="select-android-lite" data-role="variant-select" disabled>
+              <option value="" data-i18n="option_loading">Consultando GitHub...</option>
+            </select>
+          </div>
+          <footer class="card-footer">
+            <a class="btn btn-primary" data-role="download-btn" href="https://github.com/HectorZaGa/nfc-bridge-android/releases" rel="noopener">
+              <span data-i18n="btn_download_apk">Descargar APK</span>
+              <span class="visually-hidden"> NFC Bridge Lite</span>
+            </a>
+            <button type="button" class="btn btn-ghost" data-role="details-btn" disabled>
+              <span data-i18n="btn_files">Archivos y SHA-256</span>
+              <span class="visually-hidden"> de NFC Bridge Lite</span>
+            </button>
+          </footer>
+        </article>
+
+        <article class="card card--tools" data-product="android-tools">
+          <header class="card-header">
+            <img src="assets/icons/android-tools.svg" alt="" width="48" height="48" decoding="async">
+            <div class="card-title-group">
+              <h3>NFC Bridge Tools (Android)</h3>
+              <p class="badge-row">
+                <span class="version-badge" data-role="version">...</span>
+                <span class="meta-text" data-role="meta"></span>
+              </p>
+            </div>
+          </header>
+          <p class="card-desc" data-i18n="desc_android_tools">
+            Incluye el puente hacia PC además de herramientas de inspección, lectura de etiquetas y utilidades avanzadas NFC directamente en Android.
+          </p>
+          <div class="variant-field">
+            <label for="select-android-tools" data-i18n="label_apk_variant">Variante APK</label>
+            <select id="select-android-tools" data-role="variant-select" disabled>
+              <option value="" data-i18n="option_loading">Consultando GitHub...</option>
+            </select>
+          </div>
+          <footer class="card-footer">
+            <a class="btn btn-primary" data-role="download-btn" href="https://github.com/HectorZaGa/nfc-bridge-android/releases" rel="noopener">
+              <span data-i18n="btn_download_apk">Descargar APK</span>
+              <span class="visually-hidden"> NFC Bridge Tools Android</span>
+            </a>
+            <button type="button" class="btn btn-ghost" data-role="details-btn" disabled>
+              <span data-i18n="btn_files">Archivos y SHA-256</span>
+              <span class="visually-hidden"> de NFC Bridge Tools Android</span>
+            </button>
+          </footer>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer_note">
+        Los enlaces apuntan directamente a los ejecutables y APKs alojados en GitHub Releases.
+      </p>
+      <nav aria-label="Repositorios en GitHub" data-i18n-aria="nav_repos_aria">
+        <ul class="repo-links">
+          <li><a href="https://github.com/HectorZaGa/nfc-bridge-windows" rel="noopener">nfc-bridge-windows</a></li>
+          <li><a href="https://github.com/HectorZaGa/nfc-bridge-driver" rel="noopener">nfc-bridge-driver</a></li>
+          <li><a href="https://github.com/HectorZaGa/nfc-bridge-android" rel="noopener">nfc-bridge-android</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <dialog id="release-dialog" class="release-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-head">
+      <div>
+        <h2 id="dialog-title">Archivos de la release</h2>
+        <p id="dialog-subtitle" class="dialog-subtitle"></p>
+      </div>
+      <button type="button" id="dialog-close" class="btn btn-ghost dialog-close" aria-label="Cerrar" data-i18n-aria="btn_close">
+        ✕
+      </button>
+    </div>
+
+    <div class="dialog-body">
+      <div class="table-wrap">
+        <table class="assets-table">
+          <caption class="visually-hidden" data-i18n="table_caption">Lista de archivos disponibles y sumas SHA-256</caption>
+          <thead>
+            <tr>
+              <th scope="col" data-i18n="col_file">Archivo</th>
+              <th scope="col" data-i18n="col_size">Tamaño</th>
+              <th scope="col" data-i18n="col_sha">SHA-256</th>
+              <th scope="col" data-i18n="col_action">Descarga</th>
+            </tr>
+          </thead>
+          <tbody id="dialog-assets-body"></tbody>
+        </table>
+      </div>
+
+      <section class="notes-block" aria-labelledby="dialog-notes-heading">
+        <h3 id="dialog-notes-heading" data-i18n="dialog_notes">Notas de la versión</h3>
+        <pre id="dialog-notes" class="release-notes"></pre>
+      </section>
+    </div>
+
+    <div class="dialog-foot">
+      <a id="dialog-gh-link" class="btn btn-secondary" href="https://github.com/HectorZaGa" rel="noopener" data-i18n="btn_open_github">
+        Ver en GitHub Releases
+      </a>
+    </div>
+  </dialog>
+
+  <div id="live-status" class="visually-hidden" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
