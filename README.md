@@ -13,7 +13,7 @@ Página estática ligera para descargar la última versión publicada en GitHub 
 1. Crea un repositorio en GitHub llamado `nfc-bridge` (por ejemplo `https://github.com/HectorZaGa/nfc-bridge`).
 2. Inicializa Git dentro de esta carpeta (`nfc-bridge`) y sube el contenido a `main`:
    ```powershell
-   cd "E:\Github\NFC Bridge\nfc-bridge"
+   cd nfc-bridge
    git init -b main
    git add .
    git commit -m "feat: initial NFC Bridge downloads site"

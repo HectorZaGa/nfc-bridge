@@ -330,10 +330,9 @@ function scoreAsset(assetName, product, clientArch) {
 
 function formatVariantLabel(assetName, product) {
   const lower = assetName.toLowerCase();
-  const sizePart = "";
   if (product.kind === "android_apk") {
     if (!lower.includes("arm64-v8a") && !lower.includes("armeabi-v7a") && !lower.includes("x86_64") && !lower.includes("debug")) {
-      return `${t("tag_apk_universal")} — ${assetName}${sizePart}`;
+      return `${t("tag_apk_universal")} — ${assetName}`;
     }
     return assetName;
   }
